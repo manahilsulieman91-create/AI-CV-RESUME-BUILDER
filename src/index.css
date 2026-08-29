@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f5f4f1;
+  color: #211d19;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+::selection {
+  background-color: #c4d7b7;
+  color: #211d19;
+}
+
+/* subtle scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4cec2;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b3a996;
+}
+
+.paper-texture {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(21,18,16,0.035) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+.resume-page {
+  font-family: 'Source Sans 3', sans-serif;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #resume-print-root, #resume-print-root * {
+    visibility: visible;
+  }
+  #resume-print-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
